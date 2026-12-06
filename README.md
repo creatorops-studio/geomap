@@ -122,7 +122,7 @@ Four tools: `render_map`, `validate_geojson`, `map_info`, `list_styles`. Add the
 ## Contributing
 
 ```sh
-cargo test            # 35 tests, debug + release
+cargo test            # 37 tests, debug + release
 cargo fmt --check     # clean
 cargo build --release # the shipped binary
 ```
