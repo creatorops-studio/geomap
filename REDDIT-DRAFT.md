@@ -17,7 +17,7 @@ geomap is one offline Rust binary: a GeoJSON file in (points, lines, polygons, a
 
 Honest numbers, measured on a small VM (in the README):
 - 4.2x fewer tokens than the hand-written matplotlib workflow (106 vs 441 tokens, chars/4)
-- Render the sample templates in ~2.8 ms, cold start ~2.8 ms, peak RSS ~7.4 MiB
+- Render the sample templates in ~3.9 ms, cold start ~2.6 ms, peak RSS ~7.4 MiB
 - Single static binary, 1.4 MB, no Python, no API key
 
 Honest limits: no base-map tiles (no streets, no place names, no satellite imagery — it renders only your GeoJSON on a plain background), projections are equirectangular/Mercator only, labels are SVG-only in v1, no routing/geocoding. Mapbox and Google Static Maps are still the standard for real base maps — geomap is for agents that want one offline command.
@@ -26,4 +26,4 @@ Repo: https://github.com/creatorops-studio/geomap (MIT, free)
 Product page: https://creatorops-studio.com/products/geomap
 
 ## r/rust — weekly "What's Everyone Working on This Week?" thread comment ONLY
-One short comment, disclosing "I built this": geomap, a Rust CLI that renders GeoJSON to PNG/SVG offline (tiny-skia raster, hand-rolled SVG writer, equirectangular + Mercator projections), with an MCP server. 4.2x fewer tokens than the hand-written matplotlib workflow, ~2.8 ms renders. No tiles, no API. MIT.
+One short comment, disclosing "I built this": geomap, a Rust CLI that renders GeoJSON to PNG/SVG offline (tiny-skia raster, hand-rolled SVG writer, equirectangular + Mercator projections), with an MCP server. 4.2x fewer tokens than the hand-written matplotlib workflow, ~3.9 ms renders. No tiles, no API. MIT.

@@ -53,7 +53,7 @@ Single static binary (1.4 MB), no cloud, no account. No Python runtime, no API k
 ## FAQ (for the page + AI search)
 - **Is geomap really free?** Yes — MIT licensed, free core forever. Pro is a separate paid tier for presets/brand-kits/API features.
 - **Does it work offline?** Yes. 100% local; no network calls at all in the free build. No tiles are downloaded, ever.
-- **How fast is it?** ~2.8 ms to render the sample templates (regions + cities PNG 800×600 + regions SVG), ~2.8 ms cold start, ~7.4 MiB peak RSS, measured (mean of 3 runs). The README publishes the full benchmark table.
+- **How fast is it?** ~3.9 ms to render the sample templates (regions + cities PNG 800×600 + regions SVG), ~2.6 ms cold start, ~7.4 MiB peak RSS, measured (mean of 3 runs). The README publishes the full benchmark table.
 - **Does it replace Mapbox Static Images?** No — Mapbox and Google Static Maps are the standard for real maps with base tiles (streets, place names, satellite). geomap renders only your own GeoJSON data, with no tiles and no API key.
 - **What formats does it output?** PNG (`.png`) and SVG (`.svg`). SVG includes text labels; PNG renders geometry only in v1.
 - **What projections are supported?** Equirectangular (default) and Mercator. Both are simple, offline projections.
