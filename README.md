@@ -91,14 +91,14 @@ with null geometry is rejected).
 
 ## Benchmarks
 
-Measured on this VM (1.5 shared CPUs, release binary `geomap` 1,385,992 B, sha256 `48bc6c75cce9d8eea7eaf5fc1e623c2d6dd019fcddd9857d1d2c9cc23b6c679a`), sample templates `examples/regions.geojson` + `examples/cities.geojson`:
+Measured on this VM (1.5 shared CPUs, release binary `geomap` 1,382,632 B, sha256 `2a5f71522f2470c227ba00eaca5abd834df6a3bff74f6133f3e952f2333e4c07`), sample templates `examples/regions.geojson` + `examples/cities.geojson`:
 
 | Metric | Value |
 |---|---|
 | Render (regions + cities PNG 800x600 + regions SVG) | 3.9 ms mean (6 bench invocations: 2.9 / 3.3 / 3.4 / 3.8 / 4.5 / 5.2 ms; single runs 1.1–7.8 ms) |
 | Cold start (`--version`) | 2.6 ms mean (2.5 / 2.5 / 2.5 / 2.5 / 3.0 ms) |
 | Peak RSS | 7,436–7,592 KiB (~7.3–7.4 MiB) |
-| Binary | 1,385,992 B |
+| Binary | 1,382,632 B |
 | Token saving | **4.2x** (GeoJSON 92 + command 14 = 106 tokens vs matplotlib script 423 + command 18 = 441 tokens; tokens ≈ chars/4, see `benches/matplotlib-workflow.py` and `scripts/gen_bench_dump.py`) |
 
 Reproduce it with `geomap bench` (run from the repo root).
